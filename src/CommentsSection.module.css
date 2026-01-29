@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Comfortaa", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    background-color: #f4ecfd;
+}
+
+.comments-section {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.header {
+    margin: 2rem 0 1rem 0;
+}
+
+ul {
+    border-radius: 20px;
+    padding: 1rem;
+    width: 50%;
+    background-color: #c3cfff;
+}
+
+ul li {
+    list-style: none;
+    padding: 1.5rem;
+    border: 2px solid white;
+    border-radius: 20px;
+    margin: 0 0 1rem 1rem;
+    background-color: #e2c6ff;
+}
+
+.form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: column nowrap;
+    width: inherit;
+}
+
+.textarea {
+    margin: 2rem;
+    width: 60rem;
+    height: 5rem;
+    resize: none;
+    border-radius: 20px;
+    background-color: #e0e6ff;
+    text-indent: 1rem;
+    padding: 0.5rem;
+    border: none;
+
+}
+
+.send-button {
+    border: none;
+    width: 10rem;
+    height: 2rem;
+    cursor: pointer;
+    background-color: #e2c6ff;
+    &:hover {
+        border: 1px solid #ffffff;    }
+}
